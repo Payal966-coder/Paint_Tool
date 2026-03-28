@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Paint Studio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="logo">🎨 Studio</div>
+            
+            <div class="tool-section">
+                <p class="label">Basics</p>
+                <div class="grid">
+                    <button id="brush" class="tool-btn active" title="Brush"><i class="fa-solid fa-paint-brush"></i></button>
+                    <button id="eraser" class="tool-btn" title="Eraser"><i class="fa-solid fa-eraser"></i></button>
+                    <button id="line" class="tool-btn" title="Line"><i class="fa-solid fa-minus"></i></button>
+                </div>
+            </div>
+
+            <div class="tool-section">
+                <p class="label">Shapes</p>
+                <div class="grid">
+                    <button id="circle" class="tool-btn" title="Circle Outline"><i class="fa-regular fa-circle"></i></button>
+                    <button id="circle-fill" class="tool-btn" title="Circle Fill"><i class="fa-solid fa-circle"></i></button>
+                    <button id="square" class="tool-btn" title="Square Outline"><i class="fa-regular fa-square"></i></button>
+                    <button id="rect-fill" class="tool-btn" title="Rectangle Fill"><i class="fa-solid fa-square"></i></button>
+                    <button id="triangle" class="tool-btn" title="Triangle"><i class="fa-solid fa-play fa-rotate-270"></i></button>
+                    <button id="diamond" class="tool-btn" title="Diamond"><i class="fa-solid fa-diamond"></i></button>
+                    <button id="star" class="tool-btn" title="Star"><i class="fa-solid fa-star"></i></button>
+                    <button id="heart" class="tool-btn" title="Heart"><i class="fa-solid fa-heart"></i></button>
+                    <button id="arrow" class="tool-btn" title="Arrow"><i class="fa-solid fa-arrow-right"></i></button>
+                    <button id="hexagon" class="tool-btn" title="Hexagon"><i class="fa-solid fa-hexagon-nodes"></i></button>
+                </div>
+            </div>
+
+            <div class="tool-section">
+                <p class="label">Settings</p>
+                <div class="settings">
+                    <input type="color" id="color-picker" value="#6366f1">
+                    <input type="range" id="thickness" min="1" max="20" value="3">
+                </div>
+            </div>
+
+            <div class="footer-actions">
+                <button id="undo" class="action-btn"><i class="fa-solid fa-rotate-left"></i> Undo</button>
+                <button id="clear-canvas" class="action-btn danger"><i class="fa-solid fa-trash"></i> Clear</button>
+                <button id="download" class="action-btn success"><i class="fa-solid fa-download"></i> Export</button>
+            </div>
+        </aside>
+
+        <main class="canvas-holder">
+            <div id="canvas-area" class="canvas"></div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
